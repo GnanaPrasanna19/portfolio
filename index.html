@@ -1,48 +1,87 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Gnana Prasanna | UDS Project</title>
+    <title>AUTOSAR Diagnostics Project</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <style>
         body {
-            font-family: Arial, sans-serif;
-            background: linear-gradient(to right, #1f4037, #99f2c8);
-            text-align: center;
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
             color: white;
-            padding-top: 80px;
         }
 
         .card {
-            background: white;
-            color: black;
+            background: rgba(255, 255, 255, 0.1);
             padding: 40px;
             border-radius: 20px;
-            width: 400px;
-            margin: auto;
-            box-shadow: 0px 15px 35px rgba(0,0,0,0.3);
+            width: 380px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+            text-align: center;
+            animation: fadeIn 1.5s ease-in-out;
         }
 
-        a {
-            text-decoration: none;
-            background: #1f4037;
-            color: white;
-            padding: 10px 20px;
-            border-radius: 10px;
+        h1 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: #00ffd5;
+        }
+
+        .car {
+            font-size: 40px;
+            animation: moveCar 2s infinite alternate ease-in-out;
+        }
+
+        .info {
+            margin: 10px 0;
+            font-size: 16px;
+        }
+
+        .highlight {
+            color: #ffd700;
+            font-weight: bold;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(20px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+
+        @keyframes moveCar {
+            from {transform: translateX(-10px);}
+            to {transform: translateX(10px);}
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #ccc;
         }
     </style>
 </head>
 
 <body>
 
-    <div class="card">
-        <h1>Gnana Prasanna</h1>
-        <p><strong>Register No:</strong> 55910</p>
-        <h2>Automated UDS Diagnostic Testing for ECU</h2>
-        <p>Python-based automation framework for ECU diagnostics using UDS protocol.</p>
-        <br>
-        <a href="https://github.com/GnanaPrasanna1925" target="_blank">
-            View My GitHub
-        </a>
-    </div>
+<div class="card">
+
+    <div class="car">🚗</div>
+
+    <h1>🚘 AUTOSAR Diagnostics (UDS)<br>Testing with Python 🚘</h1>
+
+    <div class="info"><span class="highlight">Register No:</span> 55910</div>
+    <div class="info"><span class="highlight">Name:</span> K.Gnana Prasanna</div>
+    <div class="info"><span class="highlight">Email:</span> gnanaprasannakadiyalu@gmail.com</div>
+    <div class="info"><span class="highlight">Superset ID:</span> 5891282</div>
+
+    <div class="footer">⚙️ Automotive Embedded Systems Project 🚗</div>
+
+</div>
 
 </body>
 </html>
